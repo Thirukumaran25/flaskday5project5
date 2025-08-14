@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Edit Post</h2>
+<form method="POST">
+    Title: <input type="text" name="title" value="{{ post.title }}"><br>
+    Author: <input type="text" name="author" value="{{ post.author }}"><br>
+    Content:<br>
+    <textarea name="content" rows="5" cols="50">{{ post.content }}</textarea><br>
+    <input type="submit" value="Update Post">
+</form>
+{% endblock %}
